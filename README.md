@@ -29,9 +29,9 @@ No account, no ads and no tracking.
 
 | Games | Chat and media | Tools | From PxalFPS |
 | --- | --- | --- | --- |
-| Steam | Discord | Visual Studio Code | [Clipo](https://github.com/PxalFPS/clipo) |
-| Epic Games | Discord Canary | WinRAR | [Orbit](https://github.com/PxalFPS/Orbit) |
-| Rockstar Games | Spotify | Logitech G HUB | [Rove](https://github.com/PxalFPS/Rove) |
+| Steam | Discord | WinRAR | [Clipo](https://github.com/PxalFPS/clipo) |
+| Epic Games | Discord Canary | Logitech G HUB | [Orbit](https://github.com/PxalFPS/Orbit) |
+| Rockstar Games | Spotify | | [Rove](https://github.com/PxalFPS/Rove) |
 | FiveM | OBS Studio | | [SoundShift](https://github.com/PxalFPS/SoundShift) |
 
 ![Three apps downloading and three finished](images/downloads.png)
@@ -51,7 +51,7 @@ No account, no ads and no tracking.
 - Discord and FiveM show their own progress while they install. Epic Games and apps you added open their installer for you to follow.
 - Clipo, Orbit, Rove and SoundShift aren't code signed yet, so Windows may ask before it runs them. Every other included app must have a valid digital signature, or FreshKit won't run it.
 - FreshKit checks that a link is secure and leads to a Windows program. It can't tell whether an app you add yourself is safe, so only use links you trust.
-- This is the first version. It has been tested on Windows 11. It's built for Windows 10 too, but hasn't been tried on one yet.
+- FreshKit is new. It has been tested on Windows 11. It's built for Windows 10 too, but hasn't been tried on one yet.
 - If the window looks wrong on a PC without a graphics driver, start it with `FreshKit.exe --software-rendering`.
 
 <details>
